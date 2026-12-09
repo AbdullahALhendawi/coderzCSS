@@ -1,72 +1,114 @@
 :root {
-  --brand: #6d28d9;
-  --color: #1f2937;
+  --brand: #0369a1;
+  --color: #15803d;
 }
 body {
-  background: #f5f3ff;
-  text-align: center;
+  background: #f1f5f9;
 }
-.card {
+.card2 {
   background: #ffffff;
-  border: 2px solid #fe6ddd;
+  border: 1px solid #cbd5e1;
+  border-right: 5px solid var(--color);
   border-radius: 16px;
-  margin: 40px;
-  max-width: 360px;
+  max-width: 440px;
   box-shadow: 0 8px 24px rgba(109, 40, 217, 0.12);
   overflow-wrap: break-word;
+  margin: 0 auto;
+  margin-top: 20px;
 }
-h1 {
+.badge1 {
+  background: #dcfce7;
   color: var(--color);
-  margin: 16px 0 8px;
+  border-radius: 9px;
+  padding: 6px 14px;
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 20px;
+  margin-right: 25px;
+}
+.html1 {
+  margin-right: 25px;
+  color: #0f172a;
+}
+.note1 {
+  font-size: larger;
+  margin-right: 25px;
+  color: #64748b;
+}
+.time1 {
+  font-size: larger;
+  margin-right: 25px;
+  color: #64748b;
+}
+.btn2 {
+  border: none;
+  padding: 7px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-right: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: var(--color);
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+.card1 {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-right: 5px solid var(--brand);
+  border-radius: 16px;
+  max-width: 440px;
+  box-shadow: 0 8px 24px rgba(109, 40, 217, 0.12);
+  overflow-wrap: break-word;
+  margin: 0 auto;
+}
+.head {
+  color: #0f172a;
+  margin: 0 auto;
   font-size: 32px;
   font-weight: bold;
   text-align: center;
 }
 .btn1 {
   border: none;
-  width: 90%;
-  padding: 14px;
-  margin: 15px;
+  padding: 7px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-right: 25px;
+  margin-bottom: 25px;
   border-radius: 10px;
   background: var(--brand);
   color: #ffffff;
-  font-size: 30px;
+  font-size: 20px;
   font-weight: bold;
-  text-align: center;
 }
 
 .badge {
-  background: #ede9fe;
-  color: #6d28d9;
+  background: #e0f2fe;
+  color: var(--brand);
   border-radius: 9px;
-  padding-left: 15px;
-  padding-right: 15px;
-  padding-top: 1px;
-  padding-bottom: 1px;
+  padding: 6px 14px;
   display: inline-block;
   margin-top: 10px;
-  text-align: center;
   font-size: 20px;
+  margin-right: 25px;
 }
-.details {
-  margin: 0 24px 24px;
-  border-top: 1px solid #ddd6fe;
-  color: var(--color);
-  text-align: center;
-  font-weight: bolder;
-  font-size: 20px;
+.time {
+  font-size: larger;
+  margin-right: 25px;
+  color: #64748b;
 }
-
 .note {
-  color: #5f6f78;
-  margin-right: 20px;
-  font-weight: lighter;
-  margin: 0;
+  font-size: larger;
+  margin-right: 25px;
+  color: #64748b;
 }
-.price {
+.html {
+  margin-right: 25px;
+  color: #0f172a;
+}
+.pr {
+  font-size: larger;
   text-align: center;
-  color: var(--brand);
-  font-size: 56px;
-  font-weight: bolder;
-  margin: 0;
 }
