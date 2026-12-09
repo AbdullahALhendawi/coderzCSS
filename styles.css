@@ -1,56 +1,72 @@
 :root {
-  --brand: #12546c;
-  --color: #5f6f78;
+  --brand: #6d28d9;
+  --color: #1f2937;
 }
 body {
-  background: #f4f7f8;
+  background: #f5f3ff;
+  text-align: center;
 }
 .card {
   background: #ffffff;
-  border: 2px solid var(--brand);
+  border: 2px solid #fe6ddd;
   border-radius: 16px;
   margin: 40px;
-  max-width: 340px;
-  box-shadow: 0 8px 24px rgba(18, 84, 108, 0.15);
+  max-width: 360px;
+  box-shadow: 0 8px 24px rgba(109, 40, 217, 0.12);
   overflow-wrap: break-word;
 }
 h1 {
-  color: var(--brand);
-  margin-right: 20px;
-  font-size: 30px;
+  color: var(--color);
+  margin: 16px 0 8px;
+  font-size: 32px;
   font-weight: bold;
+  text-align: center;
 }
 .btn1 {
-  padding: 5px 10px;
-  border: 1px solid var(--brand);
+  border: none;
+  width: 90%;
+  padding: 14px;
+  margin: 15px;
+  border-radius: 10px;
   background: var(--brand);
   color: #ffffff;
-  border-radius: 5px;
-  margin-right: 20px;
-  margin-left: 7px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
 }
-.btn2 {
-  border: 1px solid var(--brand);
-  color: var(--brand);
-  border-radius: 5px;
-  padding: 5px 10px;
-}
+
 .badge {
-  background: #b6cfb4c7;
-  color: #237a36;
+  background: #ede9fe;
+  color: #6d28d9;
   border-radius: 9px;
-  padding: 5px;
-  margin-right: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 1px;
+  padding-bottom: 1px;
   display: inline-block;
   margin-top: 10px;
+  text-align: center;
+  font-size: 20px;
 }
-.des {
-  color: #5f6f78;
-  margin-right: 20px;
-  font-weight: lighter;
+.details {
+  margin: 0 24px 24px;
+  border-top: 1px solid #ddd6fe;
+  color: var(--color);
+  text-align: center;
+  font-weight: bolder;
+  font-size: 20px;
 }
+
 .note {
   color: #5f6f78;
   margin-right: 20px;
   font-weight: lighter;
+  margin: 0;
+}
+.price {
+  text-align: center;
+  color: var(--brand);
+  font-size: 56px;
+  font-weight: bolder;
+  margin: 0;
 }
