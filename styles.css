@@ -67,6 +67,7 @@ body {
   justify-content: center;
   gap: 12px;
   margin-block: 35px;
+  flex-wrap: wrap;
 }
 .card {
   border: 2px solid var(--borders);
